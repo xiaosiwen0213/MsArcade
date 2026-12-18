@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
-  "note": "桌面名称改为 MsArcade。",
-  "url": "https://github.com/xiaosiwen0213/MsArcade/releases/download/v1.0.3/MsArcade-1.0.3.apk",
-  "sha256": "5d98ffc4a8b109e2014c36875df4491a387b3f7fdc8d55ae1afea3379cae7211",
-  "size": 2950787
+  "versionCode": 4,
+  "versionName": "1.0.4",
+  "note": "修复打开时更新提示一点就关闭。",
+  "url": "https://github.com/xiaosiwen0213/MsArcade/releases/download/v1.0.4/MsArcade-1.0.4.apk",
+  "sha256": "d43e02125125361a914d2157022ca2b4bc92e956f03b4429eccb93f550e4e9f9",
+  "size": 2951325
 }
