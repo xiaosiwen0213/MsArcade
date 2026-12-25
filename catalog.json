@@ -1,8 +1,8 @@
 {
   "versionCode": 6,
   "versionName": "1.0.6",
-  "note": "去掉 .msx/加密包与换钥匙；安装器仅支持 apk/xapk/apks。",
+  "note": "1、版本 v1.0.6\n2、去掉 .msx/加密包与换钥匙\n3、安装器仅支持 apk/xapk/apks\n4、更新提示不能点外面关掉，说明按编号列出",
   "url": "https://github.com/xiaosiwen0213/MsArcade/releases/download/v1.0.6/MsArcade-1.0.6.apk",
-  "sha256": "f56db564d1b6bc0af1a4728a18c45921a4d608eb68fc3533142977163beceb6a",
-  "size": 1050472
+  "sha256": "5cdce3fe7911aa1a56ce05c613824d283280bcce01e1c7f89abf8018cbe77830",
+  "size": 1050865
 }
