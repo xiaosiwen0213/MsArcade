@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "note": "修复打开时更新提示一点就关闭。",
-  "url": "https://github.com/xiaosiwen0213/MsArcade/releases/download/v1.0.4/MsArcade-1.0.4.apk",
-  "sha256": "d43e02125125361a914d2157022ca2b4bc92e956f03b4429eccb93f550e4e9f9",
-  "size": 2951325
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "note": "去掉 .msx/加密包与换钥匙；安装器仅支持 apk/xapk/apks。",
+  "url": "https://github.com/xiaosiwen0213/MsArcade/releases/download/v1.0.6/MsArcade-1.0.6.apk",
+  "sha256": "f56db564d1b6bc0af1a4728a18c45921a4d608eb68fc3533142977163beceb6a",
+  "size": 1050472
 }
